@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Basari Stock Manager</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            width: 90%;
+        }
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        .title {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .auth-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            cursor: pointer;
+            margin: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        .auth-button:hover {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .back-button {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 1em;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .back-button:hover {
+            background: #5a6268;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🔐</div>
+        <h1 class="title">Iniciar Sesión</h1>
+        <p style="color: #666; margin-bottom: 30px;">
+            Elige tu método de autenticación
+        </p>
+        
+        <a href="#" class="auth-button" onclick="signInWithGoogle()">
+            �� Iniciar con Google
+        </a>
+        
+        <a href="#" class="auth-button" onclick="signInWithMicrosoft()">
+            💼 Iniciar con Microsoft
+        </a>
+        
+        <a href="../index.html" class="back-button">
+            ← Volver
+        </a>
+    </div>
+
+    <script>
+        function signInWithGoogle() {
+            // Aquí irá la integración con Clerk
+            alert('Integración con Google en desarrollo...');
+        }
+        
+        function signInWithMicrosoft() {
+            // Aquí irá la integración con Clerk
+            alert('Integración con Microsoft en desarrollo...');
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "clerk-auth-callback",
+  "version": "1.0.0",
+  "description": "Auth callback for Basari Stock Manager",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3001",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": ["clerk", "auth", "callback"],
+  "author": "JoseDev404Goku",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
